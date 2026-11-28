@@ -39,4 +39,4 @@ Filtros combinados, conversão explícita de tipos e relatórios mais completos.
 
 ## Licença
 
-Distribuído sob a [licença MIT](LICENSE).
+Nenhuma licença está atualmente disponível. Entre em contato com o responsável pelo repositório para obter permissão de reutilização do código.
