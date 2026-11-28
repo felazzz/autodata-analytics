@@ -41,4 +41,4 @@ Multiple combined filters, explicit type conversion, and richer downloadable rep
 
 ## License
 
-No license has been selected. All rights reserved until the author chooses one.
+Licensed under the [MIT License](LICENSE).

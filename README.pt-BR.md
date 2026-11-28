@@ -39,4 +39,4 @@ Filtros combinados, conversão explícita de tipos e relatórios mais completos.
 
 ## Licença
 
-Nenhuma licença foi escolhida. Todos os direitos estão reservados até a escolha pelo autor.
+Distribuído sob a [licença MIT](LICENSE).
